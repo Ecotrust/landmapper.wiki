@@ -1,5 +1,3 @@
-# Terms  
-
 **Feature**  
 Point, line, or polygon on map  
   
@@ -34,4 +32,5 @@ ____
 
 # Relationships  
 
-
+![tree](https://cl.ly/3I2t001T2R03/Woodland%20Discovery%20Wireframes%20-%20relationships%20(1).jpg)
+    
