@@ -17,20 +17,16 @@ Feature with area. Defined by three or more connected points that form a boundar
 Polygon that represents human survey defined area of land.  
 
 **Tax Lot**  
-Lot defined for purposes associated with taxation.  
+Lot defined for purposes associated with taxation  
 
 **Property**  
-Lot or collection of lots under a claim of ownership.  
+Lot or collection of lots bundled together  
 
 **Parcel**  
-Property or properties of lots bundled together.  
+Synonym of lot  
+Bundle of lots (non adjacent)   
 
 **Color**  
 point color, stroke color, polygon fill  
 
-____   
-
-# Relationships  
-
-![tree](https://cl.ly/3I2t001T2R03/Woodland%20Discovery%20Wireframes%20-%20relationships%20(1).jpg)
     
