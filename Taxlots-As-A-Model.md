@@ -12,3 +12,16 @@
     * SRID is 3857
 3. Create OpenLayers 2 'control' to send ajax query request on click
 4. Create view to return geojson (and other attrs, maybe) given x,y coords in 3857 (or 4326 if necessary)
+
+# Using Planning Unit Grid Approach
+1. copy shapefiles locally
+2. Copy necessary scripts from PEW-EFH
+    * process_..._grid.sh
+    * ..._field_map.json
+    * translate.py
+    * validate_fields.py
+3. Update process script and field map to reflect shapefile
+4. Update model to reflect field map
+5. Run process script
+    * issue here - resulting shapefile is missing all inserts - may need to delete it and re-run.
+6. Import resulting .sql file
