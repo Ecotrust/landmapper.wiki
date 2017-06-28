@@ -23,6 +23,5 @@
 3. Update process script and field map to reflect shapefile
 4. Update model to reflect field map
 5. Run process script
-    * issue here - resulting shapefile is missing all inserts - may need to delete it and re-run.
-    * resulting /tmp file looks good, though (at 3.1 GB... yeesh) - attempting to run it.
 6. Import resulting .sql file
+    * `psql -U postgres -d marineplanner -f ../apps/landmapper/data/taxlot_planning_grid.sql`
